@@ -1,0 +1,17 @@
+D:\lb1\MyApp\bin\Debug\net9.0\MyApp.exe
+D:\lb1\MyApp\bin\Debug\net9.0\MyApp.deps.json
+D:\lb1\MyApp\bin\Debug\net9.0\MyApp.runtimeconfig.json
+D:\lb1\MyApp\bin\Debug\net9.0\MyApp.dll
+D:\lb1\MyApp\bin\Debug\net9.0\MyApp.pdb
+D:\lb1\MyApp\bin\Debug\net9.0\FluentValidation.dll
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.csproj.AssemblyReference.cache
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.AssemblyInfoInputs.cache
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.AssemblyInfo.cs
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.csproj.CoreCompileInputs.cache
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.csproj.Up2Date
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.dll
+D:\lb1\MyApp\obj\Debug\net9.0\refint\MyApp.dll
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.pdb
+D:\lb1\MyApp\obj\Debug\net9.0\MyApp.genruntimeconfig.cache
+D:\lb1\MyApp\obj\Debug\net9.0\ref\MyApp.dll
